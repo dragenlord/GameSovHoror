@@ -1,0 +1,57 @@
+# Visual Studio / IDE
+.vs/
+.vscode/
+.vsconfig
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.user
+*.xcodeproj
+*.xcworkspace
+
+# Unreal Engine: Binaries, Build, Cache
+Binaries/*
+Plugins/**/Binaries/*
+Build/*
+!Build/*/
+Build/*/**
+!Build/*/PakBlacklist*.txt
+!Build/**/*.ico
+Intermediate/*
+Plugins/**/Intermediate/*
+DerivedDataCache/*
+Saved/*
+*_BuiltData.uasset
+SourceArt/
+**/.thumbnails/
+# Unreal Engine: SourceArt & Precompiled Assets (если не хотите хранить исходники в Git)
+SourceArt/**/*.png
+SourceArt/**/*.tga
+
+# Unreal Engine: превьюшки
+**/.thumbnails/
+
+# OS & Compiled files
+.DS_Store
+Thumbs.db
+*.slo
+*.lo
+*.o
+*.obj
+*.gch
+*.pch
+*.so
+*.dylib
+*.mod
+*.lai
+*.la
+*.a
+*.lib
+*.exe
+*.out
+*.app
+*.ipa
