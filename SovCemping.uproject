@@ -11,6 +11,9 @@
 		}
 	],
 	"Plugins": [
+        { "Name": "ProceduralMeshComponent", "Enabled": true },
+        { "Name": "OnlineSubsystemSteam", "Enabled": true },
+        { "Name": "SocketSubsystemSteamIP", "Enabled": true },
 		{
 			"Name": "ModelingToolsEditorMode",
 			"Enabled": true,
